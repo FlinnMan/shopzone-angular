@@ -1,0 +1,55 @@
+<div class="cart-container">
+  <h2>Your Cart</h2>
+
+  <div class="empty-cart" *ngIf="cartItems.length === 0">
+    <p>Your cart is empty.</p>
+    <a routerLink="/products" class="browse-btn">Browse Products</a>
+  </div>
+
+  <div *ngIf="cartItems.length > 0">
+    <div class="cart-table">
+      <div class="cart-header">
+        <span>Product</span>
+        <span>Unit Price</span>
+        <span>Quantity</span>
+        <span>Subtotal</span>
+        <span>Remove</span>
+      </div>
+
+      <div class="cart-row" *ngFor="let item of cartItems">
+        <span class="product-name">{{ item.name }}</span>
+        <span>{{ item.price | currency: 'EGP ' }}</span>
+        <span>
+          <input
+            type="number"
+            [(ngModel)]="item.quantity"
+            (ngModelChange)="updateQuantity(item)"
+            min="1"
+            class="qty-input"
+          />
+        </span>
+        <span>{{ item.price * item.quantity | currency: 'EGP ' }}</span>
+        <span>
+          <button class="remove-btn" (click)="removeItem(item.id)">✕</button>
+        </span>
+      </div>
+    </div>
+
+    <div class="cart-summary">
+      <div class="cart-total">
+        <span>Order Total:</span>
+        <span class="total-price">{{ getTotal() | currency: 'EGP ' }}</span>
+      </div>
+      <div class="cart-actions">
+        <a routerLink="/products" class="continue-btn">← Continue Shopping</a>
+        <button class="checkout-btn" (click)="placeOrder()">
+          Place Order
+        </button>
+      </div>
+    </div>
+
+    <div class="order-success" *ngIf="orderSuccess">
+      ✓ Order placed successfully! <a routerLink="/orders">View Orders</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,24 @@
+<nav class="navbar">
+  <div class="nav-brand" routerLink="/products">
+    ShopZone
+  </div>
+
+  <div class="nav-links">
+    <ng-container *ngIf="!authService.isLoggedIn()">
+      <a routerLink="/login" routerLinkActive="active">Login</a>
+      <a routerLink="/register" routerLinkActive="active">Register</a>
+    </ng-container>
+
+    <ng-container *ngIf="authService.isLoggedIn()">
+      <a routerLink="/products" routerLinkActive="active">Products</a>
+      <a routerLink="/cart" routerLinkActive="active" class="cart-link">
+        Cart
+        <span class="cart-badge" *ngIf="cartCount > 0">{{ cartCount }}</span>
+      </a>
+      <a routerLink="/orders" routerLinkActive="active">Orders</a>
+      <a routerLink="/profile" routerLinkActive="active">Profile</a>
+      <span class="user-name">👤 {{ currentUser?.name }}</span>
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    </ng-container>
+  </div>
+</nav>

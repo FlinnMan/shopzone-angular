@@ -1,0 +1,190 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Amr",
+      "email": "Amr@shopzone.com",
+      "password": "12345678",
+      "role": "user"
+    },
+    {
+      "id": 2,
+      "name": "Sara",
+      "email": "sara@shopzone.com",
+      "password": "abcdefgh",
+      "role": "admin"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "MSI Katana 15 HX B14WGK",
+      "price": 75499,
+      "category": "Electronics",
+      "stock": 3,
+      "rating": 4.5,
+      "image": "https://m.media-amazon.com/images/I/71YTBqh1xeL._AC_SX679_.jpg",
+      "details": "The MSI Katana 15 HX B14WGK is a high-performance gaming laptop powered by an Intel Core i7-14700HX processor and NVIDIA GeForce RTX 4070 GPU. It features a 15.6\" FHD 144Hz IPS display for smooth, immersive gameplay. Equipped with 16GB DDR5 RAM and a 512GB NVMe SSD, it handles demanding titles and multitasking with ease. The laptop includes a per-key RGB backlit keyboard, Wi-Fi 6E, and a comprehensive port selection including USB-C, HDMI 2.1, and Thunderbolt 4. Battery life is rated at up to 6 hours on light use."
+    },
+    {
+      "id": 2,
+      "name": "Apple Airpods Max",
+      "price": 32000,
+      "category": "Electronics",
+      "stock": 25,
+      "rating": 4.2,
+      "image": "https://m.media-amazon.com/images/I/71pGbe01SQL._AC_SX522_.jpg",
+      "details": "Apple AirPods Max deliver a premium over-ear listening experience with custom-built Apple drivers and active noise cancellation. Powered by the Apple H1 chip, they feature computational audio, Transparency mode, and Spatial Audio with dynamic head tracking. The stainless steel and aluminium build is paired with a breathable knit mesh canopy and memory foam ear cushions for all-day comfort. Battery life reaches up to 20 hours with ANC enabled, and a 5-minute charge provides 1.5 hours of playback. Compatible with all Apple devices via seamless iCloud pairing."
+    },
+    {
+      "id": 3,
+      "name": "Nike Pegasus",
+      "price": 9750,
+      "category": "Sports",
+      "stock": 15,
+      "rating": 4.7,
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/010976e6-2a9c-4fc6-879d-0032e2d75375/PEGASUS+PLUS.png",
+      "details": "The Nike Pegasus Plus is a daily trainer built for versatile performance, featuring a full-length Air Zoom unit for a responsive, cushioned ride. The engineered mesh upper provides a breathable, adaptive fit, while the rubber outsole offers reliable traction on road and track surfaces. A foam midsole delivers lightweight energy return suitable for tempo runs and long distances alike. Available in multiple colorways, the Pegasus Plus is designed for neutral to mild overpronators and supports a wide range of training paces."
+    },
+    {
+      "id": 4,
+      "name": "Drive Scorpion White Satin Bomber Varsity Sports Biker Drive Jacket",
+      "price": 4770,
+      "category": "Fashion",
+      "stock": 8,
+      "rating": 4.3,
+      "image": "https://i.ebayimg.com/images/g/uNwAAeSwSL1pX9K1/s-l1600.webp",
+      "details": "Inspired by the iconic Ryan Gosling Drive (2011) film jacket, this premium bomber features a white satin exterior with embroidered scorpion detailing on the back. The slim-fit silhouette is lined with a soft inner lining for comfort and warmth. Ribbed cuffs, collar, and hem give it a classic varsity feel, while the durable zipper closure adds a biker edge. Suitable for casual outings, themed events, or everyday streetwear styling. Available in sizes S to XXL. Machine washable."
+    },
+    {
+      "id": 5,
+      "name": "De'Longhi Maestosa Fully Automatic Coffee Machine",
+      "price": 171990,
+      "category": "Home",
+      "stock": 0,
+      "rating": 3.9,
+      "image": "https://www.cafelax.com/cdn/shop/files/67_bb0ee1e4-5725-4675-b51c-90a236ad1e4e.png?v=1738181347&width=640",
+      "details": "The De'Longhi Maestosa is a flagship fully automatic espresso machine featuring a dual boiler system for simultaneous brewing and steaming. Its 5\" touchscreen interface guides you through over 30 customisable recipes, from espresso to flat white. The integrated conical burr grinder offers 13 grind settings for precision extraction, and the LatteCrema system delivers perfectly frothed milk for lattes and cappuccinos. Stainless steel construction, cup warmer, and 2.5L water reservoir round out this professional-grade home machine."
+    },
+    {
+      "id": 6,
+      "name": "Yoga Mat",
+      "price": 450,
+      "category": "Sports",
+      "stock": 30,
+      "rating": 4.6,
+      "image": "https://m.media-amazon.com/images/I/71QHLN-Vo6L._AC_SX679_.jpg",
+      "details": "A high-density, non-slip yoga mat measuring 183cm x 61cm with a 6mm thick TPE foam core for joint support and comfort. The dual-textured surface provides excellent grip on both sides, suitable for yoga, pilates, stretching, and floor workouts. Lightweight at 1.1kg, it rolls up easily and includes a carry strap for gym or studio use. Sweat-resistant and easy to wipe clean. Free from latex, PVC, and harmful plasticisers — safe for sensitive skin and eco-conscious users."
+    },
+    {
+      "id": 7,
+      "name": "Apple Watch Series 11",
+      "price": 8500,
+      "category": "Electronics",
+      "stock": 12,
+      "rating": 4.8,
+      "image": "https://m.media-amazon.com/images/I/61CKe02e2yL._AC_SX679_.jpg",
+      "details": "The Apple Watch Series 11 features a refined aluminium or titanium case with an always-on Retina display and crack-resistant front crystal. Health sensors include blood oxygen monitoring, ECG, skin temperature sensing, and advanced sleep tracking. The S11 chip delivers faster performance and improved energy efficiency, with up to 36 hours of battery life in low power mode. Water-resistant to 50 metres and dust-resistant to IP6X, it supports cellular connectivity, emergency SOS, and crash detection. Compatible with all Apple Watch bands."
+    },
+    {
+      "id": 8,
+      "name": "Desk Lamp",
+      "price": 486,
+      "category": "Home",
+      "stock": 20,
+      "rating": 4.1,
+      "image": "https://m.media-amazon.com/images/I/718ppuAii7L._AC_SL1500_.jpg",
+      "details": "A modern LED desk lamp with 5 colour temperature modes (warm white to cool daylight) and 10 brightness levels, adjustable via a touch-sensitive base. The flexible gooseneck arm allows 360-degree positioning for precise lighting control. Built-in USB-A charging port lets you charge devices directly from the lamp. Energy-efficient 10W LED provides up to 50,000 hours of use with no bulb replacements. Compact footprint suits home office desks, nightstands, and study spaces. Includes a 1.5m power cable."
+    }
+  ],
+  "cart": [
+    {
+      "userId": 1,
+      "productId": 3,
+      "quantity": 2,
+      "name": "Running Shoes",
+      "price": 1800,
+      "id": 1
+    }
+  ],
+  "orders": [
+    {
+      "userId": 1,
+      "total": 12800,
+      "status": "pending",
+      "date": "20/04/2026",
+      "items": [
+        {
+          "productId": 2,
+          "name": "Wireless Headphones",
+          "quantity": 2,
+          "price": 3500
+        },
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 2,
+          "price": 1800
+        },
+        {
+          "productId": 4,
+          "name": "Winter Jacket",
+          "quantity": 1,
+          "price": 2200
+        }
+      ],
+      "id": 1
+    },
+    {
+      "userId": 1,
+      "total": 1800,
+      "status": "pending",
+      "date": "20/04/2026",
+      "items": [
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 1,
+          "price": 1800
+        }
+      ],
+      "id": 2
+    },
+    {
+      "userId": 1,
+      "total": 3600,
+      "status": "pending",
+      "date": "21/04/2026",
+      "items": [
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 1,
+          "price": 1800
+        },
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 1,
+          "price": 1800
+        }
+      ],
+      "id": 3
+    },
+    {
+      "userId": 1,
+      "total": 7200,
+      "status": "pending",
+      "date": "21/04/2026",
+      "items": [
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 4,
+          "price": 1800
+        }
+      ],
+      "id": 4
+    }
+  ]
+}

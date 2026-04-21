@@ -1,0 +1,33 @@
+<div class="profile-container" *ngIf="currentUser">
+  <div class="profile-card">
+    <div class="profile-avatar">
+      {{ currentUser.name.charAt(0).toUpperCase() }}
+    </div>
+
+    <h2>{{ currentUser.name }}</h2>
+    <span class="role-badge" [class.admin]="currentUser.role === 'admin'">
+      {{ currentUser.role }}
+    </span>
+
+    <div class="profile-info">
+      <div class="info-row">
+        <span class="info-label">Full Name</span>
+        <span class="info-value">{{ currentUser.name }}</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Email</span>
+        <span class="info-value">{{ currentUser.email }}</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Account Role</span>
+        <span class="info-value">{{ currentUser.role }}</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">User ID (from interceptor)</span>
+        <span class="info-value interceptor-proof">{{ userId }}</span>
+      </div>
+    </div>
+
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+</div>

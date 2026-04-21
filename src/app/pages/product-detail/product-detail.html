@@ -1,0 +1,65 @@
+<div class="detail-container" *ngIf="product">
+  <div class="detail-card">
+    <div class="detail-image">
+      <img [src]="product.image" [alt]="product.name" />
+    </div>
+
+    <div class="detail-info">
+      <span class="category-badge">{{ product.category }}</span>
+      <h1>{{ product.name }}</h1>
+
+      <div class="rating">
+        ★ {{ product.rating }} / 5.0
+      </div>
+
+      <div class="price">{{ product.price | currency: 'EGP' }}</div>
+
+      <div class="stock-info">
+        <span class="in-stock" *ngIf="product.stock > 0">
+          ✓ In Stock ({{ product.stock }} available)
+        </span>
+        <span class="out-of-stock" *ngIf="product.stock === 0">
+          ✗ Out of Stock
+        </span>
+      </div>
+
+      <div class="product-details" *ngIf="product.details">
+        <p class="details-text">
+          <span *ngIf="!detailsExpanded">{{ getShortDetails(product.details) }}<span class="ellipsis">... </span><button class="details-toggle" (click)="toggleDetails()">Show more ▼</button></span>
+          <span *ngIf="detailsExpanded">{{ product.details }} <button class="details-toggle" (click)="toggleDetails()">Show less ▲</button></span>
+        </p>
+      </div>
+
+      <div class="quantity-section" *ngIf="product.stock > 0">
+        <label>Quantity</label>
+        <div class="quantity-controls">
+          <button (click)="quantity = quantity > 1 ? quantity - 1 : 1">−</button>
+          <input
+            type="number"
+            [(ngModel)]="quantity"
+            [min]="1"
+            [max]="product.stock"
+          />
+          <button (click)="quantity = quantity < product.stock ? quantity + 1 : product.stock">+</button>
+        </div>
+        <span class="error" *ngIf="quantity < 1 || quantity > product.stock">
+          Quantity must be between 1 and {{ product.stock }}
+        </span>
+      </div>
+
+      <div class="success-toast" *ngIf="successMessage">
+        {{ successMessage }}
+      </div>
+
+      <button
+        class="add-to-cart-btn"
+        (click)="addToCart()"
+        [disabled]="product.stock === 0"
+      >
+        {{ product.stock === 0 ? 'Out of Stock' : 'Add to Cart' }}
+      </button>
+
+      <a routerLink="/products" class="back-link">← Back to Products</a>
+    </div>
+  </div>
+</div>

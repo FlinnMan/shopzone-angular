@@ -1,0 +1,35 @@
+<div class="orders-container">
+  <h2>Order History</h2>
+
+  <div class="empty-orders" *ngIf="orders.length === 0">
+    <p>You have no orders yet.</p>
+    <a routerLink="/products" class="browse-btn">Start Shopping</a>
+  </div>
+
+  <div class="order-card" *ngFor="let order of orders">
+    <div class="order-header" (click)="toggleExpand(order.id)">
+      <div class="order-meta">
+        <span class="order-id">#{{ order.id }}</span>
+        <span class="order-date">{{ order.date }}</span>
+      </div>
+      <div class="order-right">
+        <span [class]="getStatusClass(order.status)" class="status-badge">
+          {{ order.status }}
+        </span>
+        <span class="order-total">{{ order.total | currency: 'EGP' }}</span>
+        <span class="expand-icon">{{ isExpanded(order.id) ? '▲' : '▼' }}</span>
+      </div>
+    </div>
+
+    <div class="order-items" *ngIf="isExpanded(order.id)">
+      <div class="order-item" *ngFor="let item of order.items">
+        <span class="item-name">{{ item.name }}</span>
+        <span class="item-qty">x{{ item.quantity }}</span>
+        <span class="item-price">{{ item.price | currency: 'EGP' }}</span>
+        <span class="item-subtotal">
+          {{ item.price * item.quantity | currency: 'EGP' }}
+        </span>
+      </div>
+    </div>
+  </div>
+</div>

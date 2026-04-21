@@ -1,0 +1,116 @@
+.orders-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.orders-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary);
+}
+
+.empty-orders {
+  text-align: center;
+  padding: 4rem;
+  color: var(--muted);
+  background: #ffffff;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.empty-orders p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.browse-btn {
+  background: var(--primary);
+  color: white;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.order-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.order-header:hover { background: #f9f9f9; }
+
+.order-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.order-id {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #222;
+}
+
+.order-date { color: var(--muted); font-size: 0.85rem; }
+
+.order-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-pending { background: #fff8e1; color: #f9a825; }
+.status-processing { background: #e3f2fd; color: #1976d2; }
+.status-delivered { background: #e8f5e9; color: #388e3c; }
+.status-cancelled { background: #fff0f0; color: #e05a5a; }
+
+.order-total {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.expand-icon { color: var(--muted); font-size: 0.8rem; }
+
+.order-items {
+  border-top: 1px solid var(--border);
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background: #fafafa;
+}
+
+.order-item {
+  display: grid;
+  grid-template-columns: 2fr 0.5fr 1fr 1fr;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #222;
+}
+
+.item-name { font-weight: 500; }
+.item-qty { color: var(--muted); }
+.item-price { color: var(--muted); }
+.item-subtotal { font-weight: 600; color: var(--primary); text-align: right; }
