@@ -7,16 +7,16 @@
 .orders-container h2 {
   font-size: 1.8rem;
   margin-bottom: 1.5rem;
-  color: var(--primary);
+  color: #e94560;
 }
 
 .empty-orders {
   text-align: center;
   padding: 4rem;
-  color: var(--muted);
+  color: #666666;
   background: #ffffff;
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
+  border-radius: 8px;
+  border: 1px solid #dddddd;
 }
 
 .empty-orders p {
@@ -25,7 +25,7 @@
 }
 
 .browse-btn {
-  background: var(--primary);
+  background: #e94560;
   color: white;
   padding: 10px 24px;
   border-radius: 8px;
@@ -34,8 +34,8 @@
 
 .order-card {
   background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border: 1px solid #dddddd;
+  border-radius: 8px;
   margin-bottom: 1rem;
   overflow: hidden;
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
@@ -64,7 +64,7 @@
   color: #222;
 }
 
-.order-date { color: var(--muted); font-size: 0.85rem; }
+.order-date { color: #666666; font-size: 0.85rem; }
 
 .order-right {
   display: flex;
@@ -87,13 +87,13 @@
 
 .order-total {
   font-weight: 700;
-  color: var(--primary);
+  color: #e94560;
 }
 
-.expand-icon { color: var(--muted); font-size: 0.8rem; }
+.expand-icon { color: #666666; font-size: 0.8rem; }
 
 .order-items {
-  border-top: 1px solid var(--border);
+  border-top: 1px solid #dddddd;
   padding: 1rem 1.5rem;
   display: flex;
   flex-direction: column;
@@ -111,6 +111,6 @@
 }
 
 .item-name { font-weight: 500; }
-.item-qty { color: var(--muted); }
-.item-price { color: var(--muted); }
-.item-subtotal { font-weight: 600; color: var(--primary); text-align: right; }
+.item-qty { color: #666666; }
+.item-price { color: #666666; }
+.item-subtotal { font-weight: 600; color: #e94560; text-align: right; }

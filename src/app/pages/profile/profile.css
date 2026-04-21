@@ -4,13 +4,13 @@
   align-items: center;
   justify-content: center;
   padding: 2rem;
-  background: var(--bg);
+  background: #f5f5f5;
 }
 
 .profile-card {
   background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border: 1px solid #dddddd;
+  border-radius: 8px;
   padding: 2.5rem;
   width: 100%;
   max-width: 480px;
@@ -22,7 +22,7 @@
   width: 80px;
   height: 80px;
   border-radius: 50%;
-  background: var(--primary);
+  background: #e94560;
   color: white;
   font-size: 2rem;
   font-weight: 700;
@@ -50,7 +50,7 @@
 
 .role-badge.admin {
   background: #fff0f3;
-  color: var(--primary);
+  color: #e94560;
 }
 
 .profile-info {
@@ -63,13 +63,13 @@
   justify-content: space-between;
   align-items: center;
   padding: 0.9rem 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid #dddddd;
 }
 
 .info-row:last-child { border-bottom: none; }
 
 .info-label {
-  color: var(--muted);
+  color: #666666;
   font-size: 0.85rem;
 }
 
@@ -80,15 +80,15 @@
 }
 
 .interceptor-proof {
-  color: var(--primary);
+  color: #e94560;
   font-family: monospace;
 }
 
 .logout-btn {
   width: 100%;
   background: transparent;
-  border: 1px solid var(--primary);
-  color: var(--primary);
+  border: 1px solid #e94560;
+  color: #e94560;
   padding: 12px;
   border-radius: 8px;
   font-size: 1rem;
@@ -97,6 +97,6 @@
 }
 
 .logout-btn:hover {
-  background: var(--primary);
+  background: #e94560;
   color: white;
 }
